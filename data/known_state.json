@@ -1,0 +1,394 @@
+{
+  "known": {
+    "china-official": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "MOFCOM statement as republished by Guangming Daily",
+        "url": "https://m.gmw.cn/2026-11/17/content_1304587277.htm"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Guangming Daily, compiling MFA and MOFCOM",
+        "url": "https://m.gmw.cn/2026-11/18/content_1304587277.htm"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "The Paper, quoting CAC's official account",
+        "url": "https://www.thepaper.cn/newsDetail_forward_31271551"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "TMTPost",
+        "url": "https://www.tmtpost.com/7644871.html"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "HK01, quoting the filing",
+        "url": "https://global.hk01.com/即时国际/60422283/遭美国起诉涉转运英伟达芯片-邵树伟辞利通电子董事长等职务"
+      }
+    ],
+    "compute-balance": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "SemiAnalysis InferenceX B200",
+        "url": "https://inferencex.semianalysis.com/chips/b200"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "PBS NewsHour / AP",
+        "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "The Hill",
+        "url": "https://thehill.com/homenews/administration/6287503-lutnick-hearing-bessent-commerce-bis-megaspeed-nvidia-huang/"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "ABC News",
+        "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "CBC",
+        "url": "https://www.cbc.ca/news/world/livestory/howard-lutnick-testifying-before-congress-nvidia-scandal-9.7464667"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "*A US-China Net Assessment in AI Compute*",
+        "url": "https://arxiv.org/pdf/2612.07852"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Epoch AI",
+        "url": "https://epochai.substack.com/p/how-far-behind-nvidia-is-huawei"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Epoch, Huawei roadmap",
+        "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031"
+      }
+    ],
+    "diversion-cases": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "DOJ release 26-1450",
+        "url": "https://justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "SDNY release",
+        "url": "https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "DOJ release",
+        "url": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "DOJ release",
+        "url": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "DOJ, M.D. Fla.",
+        "url": "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "DOJ, N.D. Ga.",
+        "url": "https://www.justice.gov/usao-ndga/pr/chinese-national-and-two-us-citizens-charged-conspiring-smuggle-artificial"
+      }
+    ],
+    "export-rules": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "BIS, Oct 2022",
+        "url": "https://www.bis.gov/node/20292"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "affiliates rule",
+        "url": "https://www.bis.gov/press-release/department-commerce-expands-entity-list-cover-affiliates-listed-entities"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Federal Register text",
+        "url": "https://thefederalregister.org/documents/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "BIS rule, public inspection",
+        "url": "https://public-inspection.federalregister.gov/2026-23999.pdf"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "FR public inspection 2026-00789",
+        "url": "https://public-inspection.federalregister.gov/2026-00789.pdf"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "IFP analysis",
+        "url": "https://ifp.org/ai-chip-supply-diversion/"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "PDF",
+        "url": "https://whitehouse.gov/wp-content/uploads/2026/04/NSTM-4.pdf"
+      }
+    ],
+    "hearings": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Committee release",
+        "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Meeks",
+        "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "written statement, PDF",
+        "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Tech Policy Press",
+        "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "committee hearing page",
+        "url": "https://www.banking.senate.gov/hearings/oversight-of-us-export-controls"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Commerce",
+        "url": "https://www.commerce.gov/news/press-releases/2026/12/us-department-commerce-secretary-howard-lutnick-will-appear-senate"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "CBS News",
+        "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+      }
+    ],
+    "lab-security": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Anthropic threat report",
+        "url": "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "DOJ, N.D. Cal.",
+        "url": "https://www.justice.gov/usao-ndca/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Anthropic disclosure",
+        "url": "https://anthropic.com/news/detecting-and-preventing-distillation-attacks"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "*Securing AI Model Weights*",
+        "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "RAND RRA4704-1",
+        "url": "https://www.rand.org/pubs/research_reports/RRA4704-1.html"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "CSET, Sept 2026",
+        "url": "https://cset.georgetown.edu/publication/tracking-ai-chips/"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Brass and Aarne (IAPS)",
+        "url": "https://www.iaps.ai/s/Location-Verification-for-AI-Chips.pdf"
+      }
+    ],
+    "nvidia-filings": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Nvidia H200 datasheet",
+        "url": "https://www.nvidia.com/en-eu/data-center/h200/"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Nvidia, CES 2026",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-releases-new-physical-ai-models-as-global-partners-unveil-next-generation-robots"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "10-Q, quarter to Jul 2024",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "10-K, fiscal 2025",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "10-Q, quarter to Apr 2025",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "10-Q, quarter to Jul 2025",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "10-Q, quarter to Oct 25, 2026 (filed Dec 9, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Compliance release, Nov 30, 2026",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/"
+      }
+    ],
+    "rsi-capabilities": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Epoch AI's capabilities comparison",
+        "url": "https://epoch.ai/data-insights/us-vs-china-eci"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "arXiv 2612.11833",
+        "url": "https://arxiv.org/pdf/2612.11833"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Anthropic risk report update",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "Dec 10, 2026 AI R&D Risk Update",
+        "url": "https://www.anthropic.com/dec-2026-aird-risk-update"
+      }
+    ]
+  },
+  "note": "Seed = every document cited in README.md as of 2026-12-17. chipwatch.py reports anything NOT in this file as new. Run with --save after reviewing to mark items as known.",
+  "updated": "2026-12-17",
+  "version": 1
+}
