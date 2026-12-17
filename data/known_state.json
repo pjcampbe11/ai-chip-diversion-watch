@@ -70,20 +70,6 @@
         "date": "",
         "first_seen": "2026-12-17",
         "source": "readme-seed",
-        "title": "ABC News",
-        "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567"
-      },
-      {
-        "date": "",
-        "first_seen": "2026-12-17",
-        "source": "readme-seed",
-        "title": "CBC",
-        "url": "https://www.cbc.ca/news/world/livestory/howard-lutnick-testifying-before-congress-nvidia-scandal-9.7464667"
-      },
-      {
-        "date": "",
-        "first_seen": "2026-12-17",
-        "source": "readme-seed",
         "title": "*A US-China Net Assessment in AI Compute*",
         "url": "https://arxiv.org/pdf/2612.07852"
       },
@@ -231,7 +217,14 @@
         "first_seen": "2026-12-17",
         "source": "readme-seed",
         "title": "committee hearing page",
-        "url": "https://www.banking.senate.gov/hearings/oversight-of-us-export-controls"
+        "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+      },
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "written testimony (PDF)",
+        "url": "https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf"
       },
       {
         "date": "",
@@ -300,6 +293,13 @@
       }
     ],
     "nvidia-filings": [
+      {
+        "date": "",
+        "first_seen": "2026-12-17",
+        "source": "readme-seed",
+        "title": "8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm"
+      },
       {
         "date": "",
         "first_seen": "2026-12-17",

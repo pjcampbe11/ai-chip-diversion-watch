@@ -4,7 +4,7 @@ Smuggled Nvidia AI chips, the primary-source paper trail behind them, and what t
 
 Inside: the federal smuggling cases and how the diversion actually worked; what Jensen Huang said under oath; the Lutnick hearing; the export rules Washington wrote in response; Nvidia's own SEC filings; Beijing's official position; who is ahead on compute and models; what is on the record about frontier-lab security; an assessment of how long until a Chinese lab reaches the recursive self-improvement (RSI) threshold Anthropic says it has crossed, and what follows; and `chipwatch.py`, a standard-library Python tool that checks the same primary sources for anything new.
 
-> Status as of 2026-12-17. Built only on primary records: court filings, sworn testimony, the Federal Register, SEC filings, lab disclosures, PRC government statements and published research. Indictments are allegations, and every defendant is presumed innocent. The RSI timeline is my own analysis, labeled as such, with the arithmetic shown. The Lutnick hearing section is complete but built from live coverage; quotes will be checked against the official transcript when it posts.
+> Status as of 2026-12-17. Built only on primary records: court filings, sworn testimony, the Federal Register, SEC filings, lab disclosures, PRC government statements and published research. Indictments are allegations, and every defendant is presumed innocent. The RSI timeline is my own analysis, labeled as such, with the arithmetic shown. The Lutnick hearing section is checked against the committee's official video captions, with timestamps.
 
 ## Contents
 
@@ -43,7 +43,7 @@ Export controls are the main US lever on Chinese AI. They try to limit the compu
 | Scale in court | About $2.5B alleged in the largest case (SDNY), $300M+ in a second (CDCA), at least $160M in a third (SDTX), plus two smaller cases |
 | Main routes | Shell buyers, a bypassed compliance hold, Taiwan and Southeast Asia transshipment, fake labels, dummy servers staged for inspectors, and GPUs rented in Southeast Asian data centers |
 | Central company | Megaspeed International (Singapore), on the Entity List since Nov 23, 2026. Not charged; denies wrongdoing |
-| Nvidia's position | Huang acknowledged diversion under oath (Dec 1, 2026) and denies Nvidia knowingly sold to diverters. Nvidia is not charged |
+| Nvidia's position | Jensen Huang resigned as CEO and from the board on Nov 11, 2026. Under oath on Dec 1 he acknowledged diversion, and he denies Nvidia knowingly sold to diverters. Nvidia is not charged |
 | US response | Remote-access rule (91 FR 74970, effective Nov 19, 2026); Entity List; five prosecutions; Nvidia stopped shipping H200s to China in Nov 2026 |
 | Balance | US holds about 11x China's installed AI compute; smuggled chips are about 38% of China's; Chinese models trail by about 7 months |
 | RSI question | Anthropic says its internal Model 7 crossed its "Automated R&D in key domains" threshold (2.17x progress speed-up). My central estimate for a Chinese lab: late 2027 to mid 2028. Stolen weights would cut that to months |
@@ -63,17 +63,18 @@ Export controls are the main US lever on Chinese AI. They try to limit the compu
 | Mar 25, 2026 | DOJ (N.D. Ga.) charges three people over chips routed to China via Thailand |
 | Apr 23, 2026 | White House OSTP issues NSTM-4 on "industrial-scale" adversarial distillation |
 | Oct 1, 2026 | DOJ (C.D. Cal.) arrests Greg Lui over $300M+ of GPU servers smuggled to China |
+| Nov 11-12, 2026 | Jensen Huang resigns as Nvidia's President, CEO and director; CFO Colette Kress named interim CEO ([8-K](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm)) |
 | Nov 16-19, 2026 | BIS remote-access rule announced, then published and effective. MOFCOM and MFA promise countermeasures |
 | Nov 2026 | Nvidia stops shipping H200 into China |
 | Nov 23, 2026 | Megaspeed and six affiliates added to the Entity List |
 | Nov 30, 2026 | Nvidia expands compliance program; Fleet Intelligence required for non-US neoclouds |
-| Dec 1, 2026 | Huang's sworn House transcribed interview; acknowledges diversion |
+| Dec 1, 2026 | Huang, now former CEO, gives a sworn House transcribed interview; acknowledges diversion |
 | Dec 3, 2026 | Huang testifies before Senate Banking |
 | Dec 8, 2026 | Superseding SDNY indictment adds Shuwei "Sam" Shao and ties the scheme to Megaspeed |
 | Dec 9, 2026 | Nvidia 10-Q discloses the H200 halt and Megaspeed shareholder suits |
 | Dec 10, 2026 | Anthropic says internal Model 7 crossed its automated-R&D threshold; AI R&D risk now "uncertain" |
 | Dec 15, 2026 | Shao resigns as chairman of Shanghai-listed Lettall Electronic |
-| Dec 17, 2026 | Lutnick testifies before Senate Banking: says Bessent's trade team, not Commerce, sets China export policy, and that no agency recommended listing Megaspeed until Sept 9, 2026. Committee asks Nvidia's board, general counsel and BIS's under secretary to testify by Jan 29, 2027 |
+| Dec 17, 2026 | Lutnick testifies before Senate Banking: says Bessent's trade team, not Commerce, sets China export policy, and that the first request to list Megaspeed came from State on Sept 9, 2026. Committee asks Nvidia's board, general counsel and BIS's under secretary to testify by Jan 29, 2027 |
 
 ### The chips, in plain terms
 
@@ -160,7 +161,7 @@ timeline
 
 ### The Lutnick hearing (Dec 17, 2026)
 
-Commerce Secretary Howard Lutnick is testifying today before Senate Banking at a hearing titled "Oversight of U.S. Export Controls" (9:00 a.m. ET, Hart 216). See the [committee hearing page](https://www.banking.senate.gov/hearings/oversight-of-us-export-controls).
+Commerce Secretary Howard Lutnick testified under oath before Senate Banking on Dec 17, 2026, at a hearing titled "Oversight of U.S. Export Controls" (Hart 216; gaveled in about 9:15 a.m. ET, adjourned about 12:33 p.m.). The [committee hearing page](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/) carries the archived video and his [written testimony (PDF)](https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf).
 
 What the primary record says going in:
 
@@ -172,61 +173,61 @@ Lutnick's own account before the hearing, from his social media posts as reporte
 
 - BIS opened its Megaspeed investigation in late 2024, ran an on-site end-use check in 2025, and requested Nvidia financial information in May 2025.
 - Nvidia put Megaspeed on its own no-sale list in June 2025.
-- Enforcement is up: 162 indictments versus 112, 20 times more export-control penalties in 2025, and 50% more enforcement staff.
+- Enforcement is up: 162 indictments versus 112, 20 times more export-control penalties in 2025, and 50% more enforcement staff. His written testimony puts the penalties at $16M in 2024 versus $324M in 2025, and at the hearing he said enforcement staff grew 50% "to just under 300 people." The indictment counts appear in neither.
 
 Also reported going in, not yet public as documents: a June 2026 State Department cable describing "systemic, industrial-scale diversion," with at least $1.2B of Nvidia chips reaching China through Taiwan-based networks over 18 months. Commerce disputes that characterization. Separately, the Senate Intelligence Committee is seeking nearly seven years of intelligence on tech diversion to China.
 
-#### What Lutnick said (final, from live coverage; transcript pending)
+#### What Lutnick said (checked against the official video captions)
 
-From live coverage, mainly the [CBS News live blog](https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/) (final check 12:37 p.m. ET, after adjournment), plus [PBS NewsHour / AP](https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china), [The Hill](https://thehill.com/homenews/administration/6287503-lutnick-hearing-bessent-commerce-bis-megaspeed-nvidia-huang/), [CNBC](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html), [ABC News](https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567) and [CBC](https://www.cbc.ca/news/world/livestory/howard-lutnick-testifying-before-congress-nvidia-scandal-9.7464667). These are secondary sources until the official transcript posts.
+Every quote and claim below was checked against the closed captions of the committee's [archived video](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/) (3 h 33 m). Timestamps in brackets are from that video. Captions are a live record and can garble words, so a few quotes are trimmed to the parts the captions show clearly. The committee's printed transcript will take much longer: its newest posted transcript is from February 2025. Live coverage used for context: [CBS News](https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/), [PBS NewsHour / AP](https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china), [The Hill](https://thehill.com/homenews/administration/6287503-lutnick-hearing-bessent-commerce-bis-megaspeed-nvidia-huang/), [CNBC](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html).
 
 **Timeline Lutnick gave under oath**
 
 | Date | Event, per Lutnick |
 | --- | --- |
 | Jun 2025 | Nvidia puts Megaspeed on its private no-sale list |
-| Oct 2025 | He learns of the Megaspeed investigation and suspicion of diversion. He says he left it to law enforcement because the investigation was active |
-| Sep 9, 2026 | First time any agency recommends Megaspeed for the Entity List |
+| Oct 2025 | He says he learned of the Megaspeed problem from New York Times reporting, and that from then the whole End-User Review Committee knew Megaspeed was under investigation [01:00, 01:12] |
+| Sep 9, 2026 | The State Department asks to add Megaspeed to the Entity List; he says this was the first such request [01:08] |
 | Nov 2026 | Megaspeed added to the Entity List |
 
 **The Megaspeed delay**
 
-- **His defense.** Listing decisions belong to the interagency End-User Review Committee (Commerce, Defense, State, Energy). Recommending companies is "not the secretary of commerce's job even in the slightest." He says Nvidia's no-sale list was "effectively" the same as the Entity List, and that listing Megaspeed earlier "had no effect."
-- **Bessent.** On Treasury Secretary Bessent's charge that Commerce was the hold-up, he said: "That is completely wrong, I was not the hold-up." He told Sen. Warren, "He was wrong when he said that on television." He said no one in the administration asked him not to list Megaspeed.
-- **Holding off on China.** He said "over 100 companies" were requested for the Entity List. The administration's trade team, which "runs the China relationship," held off "to work it out with China and have strategic stability with China."
+- **His defense.** Listing decisions belong to the interagency End-User Review Committee (Commerce, War/Defense, State, Energy). Recommending companies is "not the Secretary of Commerce's job, even in the slightest" [02:08]. He said Nvidia's no-sale list was "effectively the same" as the Entity List [00:54], and that listing Megaspeed earlier would have "had no effect" [01:12].
+- **Bessent.** Treasury Secretary Bessent had said Treasury, State and USTR wanted Megaspeed listed for months but "Commerce has the pen." Asked by Sen. Warren, Lutnick said: "No, he was wrong when he said that on television" [00:50]. To Sen. Warnock: "That is completely wrong," and "We were not the holdup. You will see documents that prove we were not the holdup" [02:09–02:10]. Asked by Sen. Cortez Masto whether anyone asked him not to list Megaspeed: "Of course not" [01:44].
+- **Holding off on China.** "The trade team runs the China relationship." He said "over 100 companies" were asked to be put on the list, and the trade team "thought it would be better to work it out with China and have strategic stability with China" [01:48]. Later: the trade team, "led by Secretary Bessent," decided not to list companies "because of their relationship with China" [02:52].
 - **Senators' rebuttals.**
-    - Sen. Britt got him to agree that Nvidia's list is private, while the Entity List binds every US supplier. She said about $2 billion of equipment was sold to Megaspeed through other suppliers in the year between the two listings.
-    - Sen. Kennedy said "anybody with a brain" knows the two lists differ.
-    - Sen. Kim said Commerce made zero Entity List additions worldwide from October 2025 to November 2026, and called on Lutnick to resign.
-    - Lutnick conceded that Nvidia kept doing business with Megaspeed after putting it on its own list, and that "some percentage" of Megaspeed's chips reached China.
+    - Sen. Britt got him to agree that a company's no-sell list is an internal, private document that neither Commerce nor DOJ is told about [02:16], while the Entity List binds every US supplier. Citing a trade-data firm, she said Megaspeed's Malaysian affiliate, Speed Matrix, kept receiving equipment from other suppliers during Commerce's 13-month wait, including a shipment worth over $2 billion in November 2025. Lutnick said he wasn't aware of it [02:19].
+    - Sen. Kennedy said Lutnick's claim that the two lists are the same is not true, and that "anybody with a brain above a single cell organism" knows it. Lutnick replied that it is "technically true" [01:35–01:36].
+    - Sen. Kim got him to agree that Commerce, as a committee member, could have triggered a review before Sept 9 [02:21]. Kim said Commerce had made "zero additions" to the Entity List worldwide before November 2026, and called on him to resign [02:22, 02:27].
+    - Lutnick agreed that Nvidia kept doing business with Megaspeed's affiliates after putting Megaspeed on its no-sell list ("It did") [01:44], and said "some percentage" of what Megaspeed bought reached China [00:57].
 
-- **Who sets China export policy.** Pressed by Sen. Warren, who noted that federal law makes Commerce responsible, Lutnick said: "The president of the United States said the China trade team, led by Secretary Bessent, would be in charge of China export control policy, and I am an implementer." He described himself as a "coordinator and implementer," with Bessent and USTR Jamieson Greer in charge.
+- **Who sets China export policy.** In the closing round, Sen. Warren asked whether Commerce is the primary agency for export controls. Lutnick: "With respect to China, the trade team would be charged with China export control policy. I am an implementer" [03:23]. He named USTR Jamieson Greer as in charge, alongside Bessent [01:09, 01:25]. Asked if he was responsible for anything the team does, he called himself a "coordinator" and implementer, and said "the trade team makes decisions" [03:26].
 
 **H200 licenses**
 
-- He confirmed Commerce licensed about 127,000 H200 chips for China for "non-military" and "social media and e-commerce" uses, with a 25% tariff to the US government.
-- Asked by Sen. Tillis, he said the State Department objected and the president was "positive." Defense and Energy approved.
-- He blamed the earlier H20 and H800 permissions for China's gains: "I don't know why they were so starstruck by Jensen Huang. This department was not."
+- He said about 127,000 chips were sold to China under the H200 license, which was "nonmilitary, only for social media and e-commerce," and that a "25% tariff" was charged on them, paid to the US Treasury [01:04, 01:54–01:56].
+- Asked by Sen. Tillis whether a reviewing agency objected, he said yes: "State disagreed on the H200 license, which the President was positive for" [01:22]. Warren noted he had also said War (Defense) and Energy approved [03:25].
+- Asked by Sen. Kennedy how China got so many Nvidia chips, he blamed the Biden administration's approval of the H800 and H20, which he said sold "a million and a half" without a license: "I don't know why they were so star-struck by Jensen Huang. This department was not" [01:37–01:38].
 
 **Other testimony**
 
-- **AI Diffusion Rule.** Defending its cancellation to Sen. Van Hollen: "It was not a serious rule."
-- **Draft rule shown to China.** He said Nvidia's general counsel "shared it with Chinese counterparties who commented on it because they were going to be accepting the license."
+- **AI Diffusion Rule.** Defending its cancellation to Sen. Van Hollen: "It was not a serious rule" [01:34].
+- **Draft license shown to China.** Asked by Chairman Scott, he agreed that Nvidia's general counsel, Tim Teter, "shared it with Chinese counterparties who commented on it because they would be accepting the license" [00:42].
 - **Jensen Huang.**
-    - Huang shouldn't be indicted, and isn't a national security risk "that I know of."
-    - Lutnick doesn't believe Huang knew Megaspeed was diverting.
-    - He agreed Huang should be investigated: "Trust but verify."
-    - He read a text from Huang: "$40 billion of sales gone because of your licenses." He agreed to give the committee all his communications with Huang.
-- **Indictments.** He said he expects a former Megaspeed executive and an associate to be indicted "very soon." Neither has been charged. He said he cleared the words "I expect" with the Justice Department but did not say with whom. Asked afterward, Attorney General Todd Blanche said, "That's not knowledge I have," and that he does not "authorize or not authorize Cabinet members to say things."
-- **Conflicts.** "I divested and I'm serving America," he said of Cantor Fitzgerald. He said he was not aware Trump owned Nvidia stock. He denied pulling BIS agents onto his security detail; Sen. Warner replied, "I do not believe you at all, sir."
+    - Asked by Sen. Warnock whether Huang should be indicted: "I don't." Whether Huang put national security at risk: "Not that I know of" [02:07].
+    - Asked by Sen. Banks whether Huang should be investigated: "Sure. If we have suspicion of anything, we should investigate, right? Trust but verify." Whether DOJ investigated him: "That I truly don't know" [02:43–02:44].
+    - He described a text from Huang: "$40 billion of sales gone because of your licenses" [00:41]. Asked by Scott to give the committee all his communications with Nvidia and Huang, he said "Yes" [00:43].
+- **Indictments.** In his opening: "Based on what I know I expect Alice Huang and her associate to be eventually and I think very soon indicted" [00:39]. Neither has been charged. Asked by Sen. Banks whether DOJ told him: "I said from what I know, I expect her to be indicted. I will leave it to the Department of Justice" [02:42]. Asked by Sen. Alsobrooks whether he cleared it with DOJ, he stressed that he said "I expect"; the captions of the rest of his answer are garbled [03:01]. Live coverage reported him saying he cleared that wording with DOJ. Asked afterward, Attorney General Todd Blanche said, "That's not knowledge I have," and that he does not "authorize or not authorize Cabinet members to say things" (as reported by CBS News).
+- **Conflicts.** To Sen. Reed on Cantor Fitzgerald: "I divested when I came in here" [01:05]. Asked by Sen. Cortez Masto whether he knew President Trump was trading Nvidia stock: "No" [01:44]. He denied pulling BIS agents onto his security detail ("I did not… I was not involved. I didn't know"); Sen. Warner replied, "I do not believe you at all, sir" [01:14–01:15].
 
 **Committee action**
 
-- Chairman Scott and Ranking Member Warren sent letters asking Nvidia's board, General Counsel Tim Teter and Commerce Under Secretary Jeff Kessler to testify publicly by Jan 29, 2027. They said they would compel testimony if needed.
-- Closing the hearing, Scott said he will introduce legislation for two things. First, to codify and enforce BIS's [affiliates rule](https://www.bis.gov/press-release/department-commerce-expands-entity-list-cover-affiliates-listed-entities), which extends licensing restrictions to companies at least 50% owned by a listed entity. Second, stronger know-your-customer requirements.
-- Scott will invite Treasury Secretary Bessent and USTR Greer to testify. Warren said she wants to hear from both.
+- Chairman Scott announced that he and Ranking Member Warren are sending letters asking Nvidia's board, General Counsel Tim Teter and Commerce Under Secretary Jeff Kessler to appear, and "if they won't do it voluntarily we will compel them" [00:39]. The Jan 29, 2027 date comes from news reports of the letters, which were not yet posted.
+- Closing the hearing, Scott said he will introduce legislation for two things [03:30]. First, to codify and enforce BIS's [affiliates rule](https://www.bis.gov/press-release/department-commerce-expands-entity-list-cover-affiliates-listed-entities), which extends licensing restrictions to companies at least 50% owned by a listed entity. Second, stronger know-your-customer requirements.
+- Scott said the committee needs to hear from Bessent and Greer, and asked Lutnick for all relevant texts, emails and records on Nvidia and chip smuggling, including from his personal devices. Senators' written questions are due by noon Dec 24; Lutnick then has 45 days to answer [03:31–03:32].
+- In her closing, Warren said Lutnick's testimony blamed the President, Bessent, Rubio, Hegseth and Greer, and said she does not understand why he is still Secretary of Commerce [03:27–03:28].
 
-> **Status:** The hearing adjourned shortly after 12:30 p.m. ET. Quotes above come from live coverage; they will be checked against the official transcript when it posts. Run `python chipwatch.py check lutnick` to pull new primary records.
+> **Status:** Checked against the official video captions on Dec 17, 2026. The printed committee transcript is not expected for many months; differences, if any, will be noted here. Run `python chipwatch.py check lutnick` to pull new primary records.
 
 ### How Washington is closing the doors
 
@@ -272,6 +273,7 @@ Nvidia's SEC filings show tens of billions of dollars billed to Singapore while 
 | [10-K, fiscal 2025](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm) | $23,684M billed to Singapore (18% of $130,497M). "Customers use Singapore to centralize invoicing while our products are almost always shipped elsewhere." "Shipments to Singapore were less than 2% of fiscal year 2025 total revenue." |
 | [10-Q, quarter to Apr 2025](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm) | Singapore was 20% of revenue. "Over 99% of controlled Data Center compute revenue billed to Singapore was for orders from U.S.-based customers." |
 | [10-Q, quarter to Jul 2025](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm) | Singapore $10.2B in the quarter. |
+| [8-K, Nov 11, 2026](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm) | The board "accepted the resignation of Jen-Hsun Huang, as NVIDIA's President, Chief Executive Officer and member of the Board, effective immediately." CFO Colette Kress is interim CEO; Harvey C. Jones becomes the board's first chair. |
 | [10-Q, quarter to Oct 25, 2026 (filed Dec 9, 2026)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) | "In November 2026, we announced that we are no longer shipping H200 into the China market." It also discloses that PRC restrictions limited licensed H200 sales, a $0.4B H200 charge, $2.4B of Data Center Hopper revenue to China in the quarter, and the Nov 19 remote-access rule. It also discloses shareholder litigation: a securities class action (amended complaint Nov 13, 2026) alleging misleading statements about Megaspeed and Huang's relationships for Dec 19, 2024 to Nov 12, 2026, and derivative suits including *Schnipper v. Huang* (No. 3:26-cv-14131). |
 | [Compliance release, Nov 30, 2026](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/) | Fleet Intelligence, introduced 2025, covers over 100,000 data-center GPUs and becomes required for non-US neoclouds for BIS audits. Post-shipment site checks continue. The chief security officer will report to the CEO. |
 
@@ -433,7 +435,7 @@ The indictments read like an incident report for a perimeter built on trusting d
 
 ## What to watch
 
-- The Lutnick hearing transcript (Dec 17); testimony requested from Nvidia's board, Tim Teter and Under Secretary Kessler by Jan 29, 2027; Bessent and Greer invitations; Scott's affiliates-rule and know-your-customer bill.
+- Follow-ups to the Lutnick hearing: the printed transcript; his answers to written questions (due 45 days after the Dec 24 deadline for senators' questions); his Nvidia and Huang communications; testimony requested from Nvidia's board, Tim Teter and Under Secretary Kessler (reported deadline Jan 29, 2027); whether Bessent and Greer testify; Scott's affiliates-rule and know-your-customer bill.
 - *United States v. Liaw et al.* and *United States v. Lui*: discovery and trial, plus extradition attempts for the two fugitives in the SDNY case.
 - Megaspeed-related securities and derivative suits against Nvidia and Huang.
 - The remote-access rule's 90-day licensing window (about mid-February 2027) and the comment period closing Jan 19, 2027.
@@ -527,7 +529,9 @@ All accessed Dec 17, 2026. Primary records unless marked otherwise.
 - [House transcript release and page index](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview)
 - [Meeks statement](https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/)
 - [Huang Senate written statement](https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf)
-- [Lutnick hearing page](https://www.banking.senate.gov/hearings/oversight-of-us-export-controls)
+- [Lutnick hearing page and archived video](https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/)
+- [Lutnick written testimony, Dec 17, 2026 (PDF)](https://www.banking.senate.gov/wp-content/uploads/meetings/637c9382-a7ce-4c99-91e9-bb59a37d4491/Lutnick-Testimony-12-17-26_673b2038-195c-48cc-b5cb-d68d830fa1f0.pdf)
+- [Nvidia 8-K on Huang's resignation, Nov 11, 2026](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm)
 
 **Regulation and the executive branch**
 - [91 FR 74970, remote-access rule](https://thefederalregister.org/documents/2026-23529/addressing-remote-access-to-advanced-semiconductors)
